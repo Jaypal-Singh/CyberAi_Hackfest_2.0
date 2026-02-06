@@ -1,5 +1,5 @@
 import React from "react";
-import logo from "../../assets/hakathon_logo/logo.jpeg";
+import logo from "../../assets/hakathon_logo/logocrop.png";
 import { GridBackground } from "../../Components/GridBackground/GridBackground";
 import { Timeline as AceternityTimeline } from "../../Components/ui/timeline";
 import {
@@ -279,10 +279,10 @@ const Timeline = () => {
           time="2:00 PM – 4:00 PM"
           icon={Trophy}
         >
-          <div className="bg-gradient-to-r from-yellow-500/20 to-amber-500/20 p-3 rounded-lg border border-yellow-500/30">
-            <p className="text-yellow-200 font-bold">Winner Announcement</p>
-            <p className="text-sm text-yellow-100/70 mt-1">Celebrating innovation and hard work!</p>
-          </div>
+          
+            <p className="text-white font-bold">Winner Announcement</p>
+            <p className="text-sm text-white/70 mt-1">Celebrating innovation and hard work!</p>
+        
         </TimelineEventCard>
       ),
     },
@@ -299,11 +299,11 @@ const Timeline = () => {
           transition={{ duration: 0.8 }}
           className="relative z-10 flex flex-col items-center mb-12 space-y-4"
         >
-          <div className="flex items-center gap-6 p-4 bg-white/5 rounded-2xl backdrop-blur-sm border border-white/10 shadow-[0_0_30px_rgba(168,85,247,0.15)]">
+          <div className="flex items-center gap-6 p-4 ">
             <img
               src={logo}
-              alt="Ingenium 2026"
-              className="h-[150px] md:h-[180px] object-contain rounded-xl"
+              alt="ICyberAI hackfest 2.0"
+              className="h-[170px] md:h-[210px] "
             />
           </div>
         </motion.header>

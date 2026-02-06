@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useRef } from "react";
 import "./AboutUs.css";
-import logo from "../../../assets/hakathon_logo/logo.jpeg";
+import logo from "../../../assets/hakathon_logo/logocrop.png";
 
 const CountUp = ({ end, duration = 2000, suffix = "" }) => {
   const [count, setCount] = useState(0);
@@ -15,7 +15,7 @@ const CountUp = ({ end, duration = 2000, suffix = "" }) => {
           observer.disconnect();
         }
       },
-      { threshold: 0.5 }
+      { threshold: 0.5 },
     );
 
     if (elementRef.current) {
@@ -73,7 +73,7 @@ const AboutUs = () => {
             <img
               src={logo}
               alt="CyberAi Hackfest Logo"
-              className="w-[300px] h-auto object-contain mx-auto"
+              className="w-[400px] h-auto object-contain mx-auto"
             />
           </div>
         </div>

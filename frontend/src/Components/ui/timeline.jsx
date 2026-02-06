@@ -27,7 +27,7 @@ export const Timeline = ({
 
     const { scrollYProgress } = useScroll({
         target: containerRef,
-        offset: ["start 10%", "end 90%"],
+        offset: ["start 50%", "end 50%"],
     });
 
     const heightTransform = useTransform(scrollYProgress, [0, 1], [0, height]);
@@ -50,8 +50,8 @@ export const Timeline = ({
                                         borderColor: "#d8b4fe",
                                         boxShadow: "0 0 20px rgba(168, 85, 247, 0.8), 0 0 10px rgba(168, 85, 247, 0.5)"
                                     }}
-                                    viewport={{ once: true, margin: "-20%" }}
-                                    transition={{ duration: 0.4 }}
+                                    viewport={{ once: false, margin: "-50% 0px -50% 0px" }}
+                                    transition={{ duration: 0.2 }}
                                     className="h-4 w-4 rounded-full bg-neutral-800 border border-neutral-700 p-2"
                                 />
                             </div>
