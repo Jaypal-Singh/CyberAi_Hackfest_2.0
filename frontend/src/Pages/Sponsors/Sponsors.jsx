@@ -10,6 +10,7 @@ import edutechlogo from "../../assets/sponsors/lnt.png";
 import isg from "../../assets/sponsors/isg.png";
 import spodummy from "../../assets/sponsors/spodummy.jpeg";
 import { GridBackground } from "../../Components/GridBackground/GridBackground";
+import { motion } from "framer-motion";
 
 const SPONSORS_DATA = [
   { id: 1, name: "isg", logo: isg, url: "https://isgindia.org/" },
@@ -64,10 +65,14 @@ const SPECIAL_CARDS_DATA = [
 
 const SponsorCard = ({ sponsor }) => {
   return (
-    <a
+    <motion.a
       href={sponsor.url}
       target="_blank"
       rel="noopener noreferrer"
+      initial={{ opacity: 0, y: 20 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true }}
+      transition={{ duration: 0.5 }}
       className="group relative flex flex-col items-center [perspective:1000px] cursor-pointer w-full"
     >
       <div className="absolute -top-20 opacity-0 group-hover:opacity-100 transition-all duration-500 ease-out transform group-hover:-translate-y-4 z-30">
@@ -98,7 +103,7 @@ const SponsorCard = ({ sponsor }) => {
         </div>
         <div className="absolute -bottom-6 left-1/2 -translate-x-1/2 w-[90%] h-12 bg-purple-500/20 blur-[30px] rounded-[100%] opacity-0 group-hover:opacity-100 transition-opacity duration-700"></div>
       </div>
-    </a>
+    </motion.a>
   );
 };
 
@@ -107,21 +112,31 @@ const CyberSponsorPage = () => {
     <div className="relative min-h-screen w-full bg-[#030308] text-white flex flex-col items-center pt-20 pb-40 px-6 overflow-hidden">
       <GridBackground className="absolute inset-0 z-0 h-full w-full" />
 
-      <header className="relative z-10 flex flex-col items-center mt-10 mb-16 space-y-4">
+      <motion.header
+        initial={{ opacity: 0, y: -20 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ duration: 0.8 }}
+        className="relative z-10 flex flex-col items-center mt-10 mb-16 space-y-4"
+      >
         <div className="flex items-center gap-6">
           <img
             src={logo}
             alt="Ingenium 2026"
-            className="h-[190px] object-contain mb-2  rounded-xl p-2"
+            className="h-[170px] md:h-[210px] object-contain mb-2  rounded-xl p-2"
           />
         </div>
-      </header>
+      </motion.header>
 
       {/* --- Section 1: Sponsors Header --- */}
       <div className="relative z-10 mb-20 text-center">
-        <h2 className="text-4xl md:text-7xl font-bold tracking-[0.3em] text-white uppercase font-[oswald]">
+        <motion.h2
+          initial={{ opacity: 0, scale: 0.9 }}
+          animate={{ opacity: 1, scale: 1 }}
+          transition={{ duration: 0.5, delay: 0.2 }}
+          className="text-4xl md:text-7xl font-bold tracking-[0.3em] text-white uppercase font-[oswald]"
+        >
           SPONSORS
-        </h2>
+        </motion.h2>
         <div className="flex items-center justify-center gap-4 mt-6">
           <div className="h-[2px] w-24 bg-gradient-to-r from-transparent via-purple-500 to-transparent"></div>
           <div className="w-2 h-2 rotate-45 bg-purple-500 shadow-[0_0_15px_#d946ef]"></div>
@@ -143,9 +158,15 @@ const CyberSponsorPage = () => {
 
       {/* --- Section 2: Partners Header --- */}
       <div className="relative z-10 mb-32 text-center">
-        <h2 className="text-4xl md:text-7xl font-bold tracking-[0.3em] text-white uppercase font-[oswald]">
+        <motion.h2
+          initial={{ opacity: 0, scale: 0.9 }}
+          whileInView={{ opacity: 1, scale: 1 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.5 }}
+          className="text-4xl md:text-7xl font-bold tracking-[0.3em] text-white uppercase font-[oswald]"
+        >
           OUR <span className="text-purple-600">PARTNERS</span>
-        </h2>
+        </motion.h2>
         <div className="flex items-center justify-center gap-4 mt-6">
           <div className="h-[2px] w-24 bg-gradient-to-r from-transparent via-purple-500 to-transparent"></div>
           <div className="w-2 h-2 rotate-45 bg-purple-500 shadow-[0_0_15px_#d946ef]"></div>

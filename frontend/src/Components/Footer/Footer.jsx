@@ -119,11 +119,11 @@ const Footer = () => {
         <div className="text-center text-xs text-gray-500 uppercase tracking-widest flex flex-col md:flex-row justify-center items-center gap-2">
           <span>Designed and Developed by</span>
           <span className="text-purple-500 font-semibold mx-1">
-            Jaypal Singh
+            <a href="https://www.linkedin.com/in/jaypal-singh/"  target="_blank" rel="noopener noreferrer">Jaypal Singh</a>
           </span>
           <span className="hidden md:inline text-purple-900">|</span>
           <span className="text-purple-500 font-semibold mx-1">
-            Patel Jainish
+            <a href="https://www.linkedin.com/in/jainishpatel178/"  target="_blank" rel="noopener noreferrer">Patel Jainish</a>
           </span>
         </div>
       </div>
