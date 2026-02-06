@@ -1,5 +1,5 @@
 import React from "react";
-import logo from "../../assets/hakathon_logo/logo.jpeg";
+import logo from "../../assets/hakathon_logo/logocrop.png";
 import { GridBackground } from "../../Components/GridBackground/GridBackground";
 import skdada from "../../assets/sponsors/spu.png";
 
@@ -176,7 +176,7 @@ const Gallery = () => {
       <GridBackground className="absolute inset-0 z-0 h-full w-full" />
 
       {/* Header Logo */}
-      <header className="relative z-10 flex flex-col items-center mb-16 space-y-4">
+      <header className="relative z-10 flex flex-col items-center mb-16 mt-10 space-y-4">
         <div className="flex items-center gap-6">
           <img
             src={logo}

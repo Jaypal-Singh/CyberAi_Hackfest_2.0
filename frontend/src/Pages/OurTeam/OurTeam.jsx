@@ -1,5 +1,5 @@
 import React from "react";
-import logo from "../../assets/hakathon_logo/logo.jpeg";
+import logo from "../../assets/hakathon_logo/logocrop.png";
 import { GridBackground } from "../../Components/GridBackground/GridBackground";
 import "./OurTeam.css";
 import psp from "../../assets/Team/psp.jpeg";
@@ -194,12 +194,14 @@ const OurTeam = () => {
     <div className="relative min-h-screen w-full bg-[#030308] text-white flex flex-col items-center pt-20 pb-40 px-6 overflow-hidden">
       <GridBackground className="absolute inset-0 z-0 h-full w-full" />
 
-      <header className="relative z-10 flex flex-col items-center mb-16">
-        <img
-          src={logo}
-          alt="Ingenium 2026"
-          className="h-[180px] object-contain rounded-xl"
-        />
+      <header className="relative z-10 flex flex-col items-center mt-10 mb-16 space-y-4">
+        <div className="flex items-center gap-6">
+          <img
+            src={logo}
+            alt="Ingenium 2026"
+            className="h-[190px] object-contain mb-2  rounded-xl p-2"
+          />
+        </div>
       </header>
 
       <div className="relative z-10 mb-20 text-center">

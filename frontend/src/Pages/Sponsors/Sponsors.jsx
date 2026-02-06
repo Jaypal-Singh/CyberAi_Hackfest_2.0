@@ -1,5 +1,5 @@
 import React from "react";
-import logo from "../../assets/hakathon_logo/logo.jpeg";
+import logo from "../../assets/hakathon_logo/logocrop.png";
 import ietelogo from "../../assets/sponsors/iete.png";
 import iiclogo from "../../assets/sponsors/iic.png";
 import gujcostlogo from "../../assets/sponsors/gujcost.png";
@@ -104,10 +104,10 @@ const SponsorCard = ({ sponsor }) => {
 
 const CyberSponsorPage = () => {
   return (
-    <div className="relative min-h-screen w-full bg-[#030308] text-white flex flex-col items-center pt-32 pb-40 px-6 overflow-hidden">
+    <div className="relative min-h-screen w-full bg-[#030308] text-white flex flex-col items-center pt-20 pb-40 px-6 overflow-hidden">
       <GridBackground className="absolute inset-0 z-0 h-full w-full" />
 
-      <header className="relative z-10 flex flex-col items-center mb-16 space-y-4">
+      <header className="relative z-10 flex flex-col items-center mt-10 mb-16 space-y-4">
         <div className="flex items-center gap-6">
           <img
             src={logo}

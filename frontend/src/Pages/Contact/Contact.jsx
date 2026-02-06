@@ -1,6 +1,6 @@
 import React from "react";
 import { GridBackground } from "../../Components/GridBackground/GridBackground.jsx";
-import logo from "../../assets/hakathon_logo/logo.jpeg";
+import logo from "../../assets/hakathon_logo/logocrop.png";
 import ContactForm from "./ContactForm";
 import FAQ from "./FAQ";
 
@@ -11,7 +11,7 @@ const Contact = () => {
 
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header Logo */}
-        <header className="relative z-10 flex flex-col items-center mb-16 space-y-4">
+        <header className="relative z-10 flex flex-col items-center mb-16 mt-10 space-y-4">
           <div className="flex items-center gap-6">
             <img
               src={logo}

@@ -1,6 +1,6 @@
 import React from "react";
 import { Mail, MapPin, Instagram, Linkedin, Twitter } from "lucide-react";
-import logo from "../../assets/hakathon_logo/logo.jpeg"
+import logo from "../../assets/hakathon_logo/logocrop.png";
 
 const Footer = () => {
   return (
@@ -11,10 +11,7 @@ const Footer = () => {
           <div className="flex flex-col items-center md:items-start">
             <div className="mb-6 relative group">
               {/* Gear Icon with 2026 */}
-              <img src={logo} className="h-50 w-50"></img>
-              <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 mt-8 md:mt-10 mr-4">
-                <span className="text-2xl font-bold text-purple-500">2026</span>
-              </div>
+              <img src={logo} className="w-[400px] h-auto"></img>
             </div>
           </div>
 
@@ -71,7 +68,8 @@ const Footer = () => {
                   {/* Text Container */}
                   <div className="text-gray-400 group-hover:text-gray-300 transition-colors text-sm">
                     <p className="leading-relaxed">
-                      Sankalchand Patel University,<br />
+                      Sankalchand Patel University,
+                      <br />
                       Visnagar, Gujarat
                     </p>
                   </div>
@@ -89,7 +87,6 @@ const Footer = () => {
                   spu.ac.in
                 </a>
               </div>
-
 
               <div className="flex gap-4 mt-2">
                 <a
