@@ -14,7 +14,7 @@ import {
   CheckCircle,
   Zap,
   Coffee,
-  Info
+  Info,
 } from "lucide-react";
 import { motion } from "framer-motion";
 
@@ -64,8 +64,13 @@ const Timeline = () => {
           time="When Ready"
           icon={Flag}
         >
-          <p className="mb-2">The portals open! Students from across the nation can start registering their teams.</p>
-          <span className="text-xs text-neutral-500 italic">Website & Brochure Launch</span>
+          <p className="mb-2">
+            The portals open! Students from across the nation can start
+            registering their teams.
+          </p>
+          <span className="text-xs text-neutral-500 italic">
+            Website & Brochure Launch
+          </span>
         </TimelineEventCard>
       ),
     },
@@ -98,7 +103,8 @@ const Timeline = () => {
           time="8:00 AM – 10:00 AM"
           icon={Coffee}
         >
-          Registration and Check-in process for all teams. Fuel up with a hearty breakfast before the hackathon begins!
+          Registration and Check-in process for all teams. Fuel up with a hearty
+          breakfast before the hackathon begins!
         </TimelineEventCard>
       ),
     },
@@ -134,8 +140,12 @@ const Timeline = () => {
           time="1:00 PM – 6:00 PM"
           icon={Code}
         >
-          <p className="text-purple-300 font-bold tracking-wide">THE HACKING MARATHON STARTS!</p>
-          <p className="mt-1 opacity-80">Get your fingers on the keyboard and start building.</p>
+          <p className="text-purple-300 font-bold tracking-wide">
+            THE HACKING MARATHON STARTS!
+          </p>
+          <p className="mt-1 opacity-80">
+            Get your fingers on the keyboard and start building.
+          </p>
         </TimelineEventCard>
       ),
     },
@@ -147,7 +157,8 @@ const Timeline = () => {
           time="6:00 PM – 7:00 PM"
           icon={Monitor}
         >
-          First round of judging. Show your initial prototyping progress to the mentors.
+          First round of judging. Show your initial prototyping progress to the
+          mentors.
         </TimelineEventCard>
       ),
     },
@@ -279,10 +290,10 @@ const Timeline = () => {
           time="2:00 PM – 4:00 PM"
           icon={Trophy}
         >
-          
-            <p className="text-white font-bold">Winner Announcement</p>
-            <p className="text-sm text-white/70 mt-1">Celebrating innovation and hard work!</p>
-        
+          <p className="text-white font-bold">Winner Announcement</p>
+          <p className="text-sm text-white/70 mt-1">
+            Celebrating innovation and hard work!
+          </p>
         </TimelineEventCard>
       ),
     },
@@ -299,11 +310,11 @@ const Timeline = () => {
           transition={{ duration: 0.8 }}
           className="relative z-10 flex flex-col items-center mb-12 space-y-4"
         >
-          <div className="flex items-center gap-6 p-4 ">
+          <div className="flex items-center gap-6 mt-10">
             <img
               src={logo}
               alt="ICyberAI hackfest 2.0"
-              className="h-[170px] md:h-[210px] "
+              className="h-[170px] md:h-[210px] object-contain mb-2  rounded-xl p-2"
             />
           </div>
         </motion.header>
@@ -314,18 +325,15 @@ const Timeline = () => {
             initial={{ opacity: 0, scale: 0.9 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.5, delay: 0.2 }}
-            className="text-4xl md:text-7xl font-bold tracking-[0.2em] text-white uppercase font-[oswald]"
+            className="text-4xl md:text-7xl font-bold tracking-[0.3em] text-white uppercase font-[oswald]"
           >
-            TIMELINE
+            TIME<span className="text-purple-600">LINE</span>
           </motion.h2>
           <div className="flex items-center justify-center gap-4 mt-6">
             <div className="h-[2px] w-12 md:w-32 bg-gradient-to-r from-transparent via-purple-500 to-transparent"></div>
             <div className="w-3 h-3 rotate-45 bg-purple-500 shadow-[0_0_15px_#d946ef] animate-pulse"></div>
             <div className="h-[2px] w-12 md:w-32 bg-gradient-to-l from-transparent via-purple-500 to-transparent"></div>
           </div>
-          <p className="text-neutral-400 mt-4 max-w-lg mx-auto text-sm md:text-base">
-            Follow the journey of Ingenium 2026 from registration to the final showdown.
-          </p>
         </div>
 
         <AceternityTimeline data={data} />
